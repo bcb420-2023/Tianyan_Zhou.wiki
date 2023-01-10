@@ -1,0 +1,17 @@
+# Objectives
+1. The goal is to finish the contents of lecture 1: welcome and lecture 1: docker. 
+2. Finish the first assignment: initial set up.
+3. Get familiar with GitHub and how to write journals in the student wiki.
+4. Document everything that was done and learned in the first journal. 
+Date started: 1/10/2023
+Date finished: 1/10/2023
+Time estimated: 1h
+Time took: 2h
+
+# Procedures
+1. Watch the 2 lecture videos of the first week.
+2. Go to the organization of bcb420-2023 on GitHub, and enter a new issue containing my name and GitHub name for being added into the organization.
+3. Wait for the invitation to be added. 
+4. Go to [Student-wiki ](https://github.com/bcb420-2023/Student-wiki) and add my own GitHub repository and the student wiki link to the list.
+
+
