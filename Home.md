@@ -6,5 +6,5 @@ Welcome to the Tianyan_Zhou wiki!
 * You can reach me out at melody.zhou@mail.utoronto.ca
 
 # Journal
-* Journal entry #1: Account Set-up
+* Journal entry #1: [Account Set-up](https://github.com/bcb420-2023/Tianyan_Zhou/wiki/Journal-Entry-%231:-Initial-Set-Up)
 
