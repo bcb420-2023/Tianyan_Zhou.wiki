@@ -2,7 +2,11 @@
 1. The goal is to finish the contents of lecture 1: welcome and lecture 1: docker. 
 2. Finish the first assignment: initial set up.
 3. Get familiar with GitHub and how to write journals in the student wiki.
-4. Document everything that was done and learned in the first journal.  Date started: 1/10/2023  Date finished: 1/11/2023  Time estimated: 1h  Time took: 3h
+4. Document everything that was done and learned in the first journal.<br>
+Date started: 1/10/2023<br>
+Date finished: 1/11/2023<br>
+Time estimated: 1h<br>
+Time took: 3h<br>
 
 # Procedures
 1. Watch the 2 lecture videos of the first week.
