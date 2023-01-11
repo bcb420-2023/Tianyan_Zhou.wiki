@@ -17,6 +17,13 @@ Time took: 3h
 6. Updates a few packages and restart Docker.
 7. Create a new image and container from the BCB420 [dockerfile]( https://hub.docker.com/repository/docker/risserlin/bcb420-base-image).
 8. Open Windows PowerShell, navigate to the Desktops/BCB420/docker/ folder, and enter `docker run -e PASSWORD=changeit --rm -v ${PWD}:/home/rstudio/projects -p 8787:8787 risserlin/bcb420-base-image:winter2023`.
-9. Open a new browser, and navigate to "localhost:8787". The rStudio is opened and a new file is saved into the local folder. 
+9. Open a new browser, and navigate to "localhost:8787". The rStudio is opened, and a new file is saved into the local folder. 
+
+# Results:
+* GitHub account is set up. The BCB420 organization page is joined, and the student wiki page is set up. 
+* Docker is downloaded, and the image and container from the BCB420 dockerfile are created.
+* learned how to write a journal on the student wiki.
+
+
 
 
