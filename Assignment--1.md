@@ -16,12 +16,12 @@ Time took: 48h<br>
 
 # Dataset Selection
 * The following code is used in step 1 to choose my GEO dataset from GEOmetadb
-
-`Setting up GEOmetadb
+```{r}
+Setting up GEOmetadb
 ```{r}
 if(!file.exists('GEOmetadb.sqlite')) getSQLiteFile()
 ```
-#Connect to the newly downloaded GEO meta data database
+Connect to the newly downloaded GEO meta data database
 ```{r}
 con <- dbConnect(SQLite(),'GEOmetadb.sqlite')
 ```
@@ -55,6 +55,7 @@ counts_files <- rs$supplementary_file[grep(rs$supplementary_file,
                                            pattern = "count", ignore.case = TRUE)]
 
 ```
+```{r}
 
 The datasets choosed is GSE150621. The following step is data exploration of the dataset chose. `
 
