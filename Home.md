@@ -6,6 +6,6 @@ Welcome to the Tianyan_Zhou wiki!
 * You can reach me out at melody.zhou@mail.utoronto.ca
 
 # Journal
-* Journal entry #1: [Account Set-up](https://github.com/bcb420-2023/Tianyan_Zhou/wiki/Journal-Entry-%231:-Initial-Set-Up)
-* Journal entry #2: [Assignment 1](https://github.com/bcb420-2023/Tianyan_Zhou/wiki/Assignment--1:-data-selection-and-initial-processing)
+* 1: [Account Set-up](https://github.com/bcb420-2023/Tianyan_Zhou/wiki/Journal-Entry-%231:-Initial-Set-Up)
+* 2: [Assignment 1: Data set Selection and Initial Processing](https://github.com/bcb420-2023/Tianyan_Zhou/wiki/Assignment--1:-data-selection-and-initial-processing)
 
