@@ -7,4 +7,5 @@ Welcome to the Tianyan_Zhou wiki!
 
 # Journal
 * Journal entry #1: [Account Set-up](https://github.com/bcb420-2023/Tianyan_Zhou/wiki/Journal-Entry-%231:-Initial-Set-Up)
+* Journal entry #2: [Assignment 1](https://github.com/bcb420-2023/Tianyan_Zhou/wiki/Assignment--1:-data-selection-and-initial-processing)
 
