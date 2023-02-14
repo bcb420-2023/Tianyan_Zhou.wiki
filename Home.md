@@ -5,7 +5,7 @@ Welcome to the Tianyan_Zhou wiki!
 * I love cats, and I have a British Shorthair. I also love traveling and visiting art museums.
 * You can reach me out at melody.zhou@mail.utoronto.ca
 
-# Journal
+# Journals
 * 1: [Account Set-up](https://github.com/bcb420-2023/Tianyan_Zhou/wiki/Journal-Entry-%231:-Initial-Set-Up)
 * 2: [Assignment 1: Data set Selection and Initial Processing](https://github.com/bcb420-2023/Tianyan_Zhou/wiki/Assignment--1:-data-selection-and-initial-processing)
 
