@@ -14,10 +14,10 @@ Time took: 48h<br>
 3. Do mapping, data cleaning, and grouping for the dataset.
 4. Normalization and creating charts.
 
-#Dataset Selection
+# Dataset Selection
 * The following code is used in step 1 to choose my GEO dataset from GEOmetadb
 
-`#Setting up GEPmetadb
+`Setting up GEOmetadb
 ```{r}
 if(!file.exists('GEOmetadb.sqlite')) getSQLiteFile()
 ```
@@ -25,8 +25,8 @@ if(!file.exists('GEOmetadb.sqlite')) getSQLiteFile()
 ```{r}
 con <- dbConnect(SQLite(),'GEOmetadb.sqlite')
 ```
-#Data selection
-I create a sql searches in the GEOmetadb.sqlite, looking for dataset with submission date after 2013, associated with diabetes, homo sapians, and high-throughput sequencing.
+
+I created a sql search in the GEOmetadb.sqlite, looking for datasets with submission dates after 2013, associated with diabetes, homo sapiens, and high-throughput sequencing.
 ```{r}
 sql <- paste("SELECT DISTINCT gse.title,gse.gse, gpl.title,",
              " gse.submission_date,",
@@ -44,7 +44,7 @@ sql <- paste("SELECT DISTINCT gse.title,gse.gse, gpl.title,",
 rs <- dbGetQuery(con,sql) ##put the result of search into a variable
 head(rs) #Show the 6 top results
 ```
-#Break the file names up and just get the actual file name
+Break the file names up and just get the actual file name
 ```{r}
 unlist(lapply(rs$supplementary_file,
               FUN = function(x){x <- unlist(strsplit(x,";")) ;
@@ -56,7 +56,7 @@ counts_files <- rs$supplementary_file[grep(rs$supplementary_file,
 
 ```
 
-#The datasets choosed is GSE150621. The following step is data exploration of the dataset chose. `
+The datasets choosed is GSE150621. The following step is data exploration of the dataset chose. `
 
 * The results are:
 `[1] "GSE162689_raw_counts_all.txt.gz"                  "GSE160472_islet_snATAC.cluster_labels.txt.gz"     "GSE160472_islet_snATAC.cluster_labels.txt.gz"    
@@ -71,7 +71,7 @@ counts_files <- rs$supplementary_file[grep(rs$supplementary_file,
 [28] "GSE96568_raw_counts_T1D_single_cell.txt.gz"       "GSE90028_processed_data_file.txt.gz"              "GSE85527_metrics_AbATE_single_cell_libs.txt.gz"  `
 * I chosed the 7th dataset: **GSE150621**.
 
-#Data Accessing, Cleaning, Mapping, and the Normalization:
+# Data Accessing, Cleaning, Mapping, and the Normalization:
 * See the R notebook: [assignment 1 html](https://github.com/bcb420-2023/Tianyan_Zhou/blob/main/A1.html)
 
 # Conclusion and Outlook:
