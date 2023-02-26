@@ -26,5 +26,5 @@ UniProtKB can be accessed and downloaded from the UniProt website at https://www
 **5. How is the data formatted and released? Does it exist in some sort of standard file format?**    
 The data in UniProtKB is stored in a standardized format called the UniProtKB/Swiss-Prot format. This format includes a wide range of fields for protein and biomolecule annotations, such as gene names, protein names, functional descriptions, cross-references to other databases, and amino acid sequences. The data is released in several formats, including FASTA, XML, and RDF, and can be accessed and downloaded through the UniProt website.
 
-**6. What identifiers are associated with these annotations? **     
+**6. What identifiers are associated with these annotations?**     
 UniProtKB uses several identifiers to associate annotations with proteins, including UniProt accession numbers, gene names, and other cross-references to external databases, such as NCBI's RefSeq and Ensembl. UniProtKB also includes links to other protein-related resources, such as the Protein Data Bank (PDB) and the Protein Atlas.
