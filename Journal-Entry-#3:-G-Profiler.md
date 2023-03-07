@@ -76,6 +76,6 @@ response to abiotic stimulus
 positive regulation of cellular biosynthetic process
 
 # Reference:
-Kolberg, L., Pinheiro, B. A., Reimand, J., & Vilo, J. (2021). GOSt: a tool for identifying the most significant biological processes groups and ranking their relative importance. BMC bioinformatics, 22(1), 1-11. doi: 10.1186/s12859-021-04222-4
+Kolberg, L., Pinheiro, B. A., Reimand, J., & Vilo, J. (2021). GOSt: a tool for identifying the most significant biological processes groups and ranking their relative importance. BMC bioinformatics, 22(1), 1-11. https://doi: 10.1186/s12859-021-04222-4
 
 Hu, Y., Raz, Y., Haro, M., Recouvreux, M. S., Taylan, E., Lester, J., Millstein, J., Walts, A. E., Karlan, B. Y., & Orsulic, S. (2020). Are Epithelial Ovarian Cancers of the Mesenchymal Subtype Actually Intraperitoneal Metastases to the Ovary? Frontiers in Cell and Developmental Biology, 8. https://doi.org/10.3389/fcell.2020.00647
