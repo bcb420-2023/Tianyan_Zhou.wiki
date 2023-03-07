@@ -19,10 +19,13 @@ The goal is to explore the usage of [g:profiler](https://biit.cs.ut.ee/gprofiler
 6. Looking at the rightmost individual gene expression section of the running result, record the relevant terms to the first gene, "TFEC." 
 
 # Results:
-**1. What is the top term returned in each data source?**
-Reactome: Immune System, REAC:R-HSA-168256   
-Go biological process: immune system process, [GO:0002376]   
-Wiki pathways: Allograft rejection, WP:WP2328   
+**1. What is the top term returned in each data source?**   
+
+**Reactome**: Immune System, REAC:R-HSA-168256   
+ 
+**GO biological process**: immune system process, [GO:0002376]   
+
+**Wiki pathways**: Allograft rejection, WP:WP2328   
 
 
 **2. How many genes are in each of the above genesets returned? (hint, in the Detailed results tab of g:profiler results if you click on the arrows next to the stats heading you will be able to see the number of genes in a term, number of genes in your query and number of genes in your query that are also in your term)**
