@@ -8,5 +8,5 @@ Welcome to the Tianyan_Zhou wiki!
 # Journals
 * 1: [Account Set-up](https://github.com/bcb420-2023/Tianyan_Zhou/wiki/Journal-Entry-%231:-Initial-Set-Up)
 * 2: [Assignment 1: Data set Selection and Initial Processing](https://github.com/bcb420-2023/Tianyan_Zhou/wiki/Assignment--1:-data-selection-and-initial-processing)
-* 3: [Annotation Source: UniprotKB](https://github.com/bcb420-2023/Tianyan_Zhou/wiki/Annotation-source:-UniProtKB)
+* 3: [Annotation Source: UniprotKB](https://github.com/bcb420-2023/Tianyan_Zhou/wiki/Journal-Entry-%232:-Annotation-source:-UniProtKB)
 * 4: [G Profiler](https://github.com/bcb420-2023/Tianyan_Zhou/wiki/Journal-Entry-%233:-G-Profiler)
