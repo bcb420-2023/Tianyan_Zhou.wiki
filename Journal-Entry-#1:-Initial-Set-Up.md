@@ -19,7 +19,8 @@ Time took: 3h<br>
 5. Download [Docker](https://www.docker.com/products/docker-desktop/).
 6. Updates a few packages and restart Docker.
 7. Create a new image and container from the BCB420 [dockerfile]( https://hub.docker.com/repository/docker/risserlin/bcb420-base-image).
-8. Open Windows PowerShell, navigate to the Desktops/BCB420/docker/ folder, and enter `docker run -e PASSWORD=changeit --rm -v ${PWD}:/home/rstudio/projects -p 8787:8787 risserlin/bcb420-base-image:winter2023`.
+8. Open Git Bash, navigate to the Desktops/BCB420/docker/ folder, and enter `winpty docker run -e PASSWORD=changeit --rm -v /$(pwd):/home/rstudio/projects -p 8787:8787 risserlin/bcb420-base-image:winter2023
+`.
 9. Open a new browser, and navigate to "localhost:8787". The rStudio is opened, and a new file is saved into the local folder. 
 
 # Results:
