@@ -1,5 +1,6 @@
 # Objectives
-* Based on the normalized data of GSE150621 from assignment 1, perform differential gene expression analysis and over-threshold representation analysis .<be>
+* Based on the normalized data of GSE150621 from assignment 1, perform differential gene expression analysis and over-threshold representation analysis.<be>
+* Document the work done for [Assignment 2](https://github.com/bcb420-2023/Tianyan_Zhou/blob/main/A2_TianyanZhou.Rmd)
 
 Date started: 3/10/2023<br>
 Date finished: 3/15/2023<br>
