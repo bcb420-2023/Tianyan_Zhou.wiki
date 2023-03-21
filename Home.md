@@ -11,3 +11,4 @@ Welcome to the Tianyan_Zhou wiki!
 * 3: [Annotation Source: UniprotKB](https://github.com/bcb420-2023/Tianyan_Zhou/wiki/Journal-Entry-%232:-Annotation-source:-UniProtKB)
 * 4: [G Profiler](https://github.com/bcb420-2023/Tianyan_Zhou/wiki/Journal-Entry-%233:-G-Profiler)
 * 5: [Assignment 2: Differential-Gene-expression-and-Preliminary-ORA](https://github.com/bcb420-2023/Tianyan_Zhou/wiki/Assignment-2:-Differential-Gene-expression-and-Preliminary-ORA)
+* 6: [GSEA](https://github.com/bcb420-2023/Tianyan_Zhou/wiki/GSEA)
