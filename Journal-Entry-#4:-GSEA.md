@@ -55,8 +55,9 @@
    The top gene SAMD9.
 
 # Conclusion
-* The Gene Set Enrichment Analysis (GSEA) is a powerful tool for analyzing high-throughput gene expression data. By comparing gene expression profiles to a pre-defined set of gene sets, GSEA can identify pathways and biological processes that are differentially regulated between different experimental conditions or phenotypes. 
-* GSEA is widely used in both basic and clinical research, and it can provide valuable insights into the molecular mechanisms underlying complex biological phenomena. However, the correct interpretation of GSEA results requires careful consideration of various factors, including the choice of gene sets, the statistical significance threshold, and the biological context of the analysis. Therefore, GSEA should be used in conjunction with other complementary approaches to achieve a more comprehensive understanding of complex biological systems.
+* The Gene Set Enrichment Analysis (GSEA) is a powerful tool for analyzing high-throughput gene expression data. 
+* By comparing gene expression profiles to a pre-defined set of gene sets, GSEA can identify pathways and biological processes that are differentially regulated between experimental conditions or phenotypes. 
+
 
 # Reference:
 Subramanian, A., Kuehn, H., Gould, J., Tamayo, P., & Mesirov, J. P. (2007). GSEA-P: a desktop application for Gene Set Enrichment Analysis. Bioinformatics, 23(23), 3251-3253.
