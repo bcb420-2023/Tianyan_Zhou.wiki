@@ -14,7 +14,7 @@ Time took: 4days<br>
 #  Non-thresholded Gene Set Enrichment Analysis
 1. Download the genesets from Bader's lab from `https://download.baderlab.org/EM_Genesets/current_release/Human/symbol/` . I selected the latest file with GOBP and all pathways "Human_GOBP_AllPathways_no_GO_iea_March_02_2023_symbol.gmt". In GSEA, I first loaded two files: the geneset database from Bader's lab and the ranks.rnk file, which was generated in the above step. 
 
-2. Then I ran GSEA using the parameters of 
+2. Then I ran GSEA(4.3.2) using the parameters of 
 * Number of permutations: 1000
 * Max size: 500
 * Min size: 15
@@ -25,7 +25,6 @@ Time took: 4days<br>
 ![image](https://user-images.githubusercontent.com/91225124/229881132-4af95c81-11b9-493c-b397-2dcc8cd6edde.png)
 
 ## Results:
-* The HTML [GSEA report](file:///C:/Users/Melody/gsea_home/output/apr02/GSEA.GseaPreranked.1680468184018/gsea_report_for_na_neg_1680468184018.html)
 * The down-regulated genesets are similar to assignment 2's result, focusing on the immune response. However, many up-regulated protein syntheses did not occur in the results of A2. This is a straightforward comparison because the top 20 up-regulated pathways are all made up of different kinds of protein, while the ones in A2 focus on other different ones.    
 * up-regulated pathways:
  
