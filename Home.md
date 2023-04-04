@@ -12,3 +12,4 @@ Welcome to the Tianyan_Zhou wiki!
 * 4: [G Profiler](https://github.com/bcb420-2023/Tianyan_Zhou/wiki/Journal-Entry-%233:-G-Profiler)
 * 5: [Assignment 2: Differential-Gene-expression-and-Preliminary-ORA](https://github.com/bcb420-2023/Tianyan_Zhou/wiki/Assignment-2:-Differential-Gene-expression-and-Preliminary-ORA)
 * 6: [GSEA](https://github.com/bcb420-2023/Tianyan_Zhou/wiki/Journal-Entry-%234:-GSEA)
+* 7: [Assignment 3: Data set Pathway and Network Analysis](https://github.com/bcb420-2023/Tianyan_Zhou/wiki/Assignment-3:-Data-set-Pathway-and-Network-Analysis)
