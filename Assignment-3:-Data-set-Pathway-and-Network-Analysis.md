@@ -1,6 +1,5 @@
 # Objectives
 * Using the ranked dataset obtained in [Assignment 2](https://github.com/bcb420-2023/Tianyan_Zhou/blob/main/A2_TianyanZhou.Rmd), perform non-threshold analysis using [GSEA](https://www.gsea-msigdb.org/gsea/index.jsp) and visualize the network using [Cytoscape](https://cytoscape.org/)
-<be>
 * Document the work done for [Assignment 3](https://github.com/bcb420-2023/Tianyan_Zhou/blob/main/A3_TianyanZhou.Rmd)
 
 Date started: 4/1/2023<br>
@@ -9,14 +8,14 @@ Time estimated: 4days<br>
 Time took: 4days<br>
 
 # Introduction: recap from assignment 1 and assignment 2
-1. introduce the basic information of [GSE150621](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE150621), and the basic statistics from assignment 1 and assignment 2. 
-2. Re-demonstrate the truck of codes in assignment 2, which performs differential gene expression analysis using the EdgeR method on a dataset obtained from GEO (Gene Expression Omnibus). The dataset is read from a text file containing normalized counts, and the samples are classified into groups based on their labels. The top differentially expressed genes are then identified using the EdgeR method, and the results are exported as a ranked list in a tab-separated text file.This ranked file is going to be used for the GSEA analysis for the next steps. 
+1. Introduce the basic information of [GSE150621](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE150621), and the basic statistics from assignment one and assignment 2. 
+2. Re-demonstrate the truck of codes in assignment 2, which performs differential gene expression analysis using the EdgeR method on a dataset obtained from GEO (Gene Expression Omnibus). The dataset is read from a text file containing normalized counts, and the samples are classified into groups based on their labels. The top differentially expressed genes are then identified using the EdgeR method, and the results are exported as a ranked list in a tab-separated text file. This ranked file will be used for the GSEA analysis for the next steps. 
 
-#  Non-thresholded Gene set Enrichment Analysis
-1. Download the genesets from Bader's lab from `https://download.baderlab.org/EM_Genesets/current_release/Human/symbol/`. I selected the latest file with GOBP and all pathways "Human_GOBP_AllPathways_no_GO_iea_March_02_2023_symbol.gmt". In GSEA, I first loaded two files: the geneset database from Bader's lab and the ranks.rnk file, which was generated in the above step. 
+#  Non-thresholded Gene Set Enrichment Analysis
+1. Download the genesets from Bader's lab from `https://download.baderlab.org/EM_Genesets/current_release/Human/symbol/` . I selected the latest file with GOBP and all pathways "Human_GOBP_AllPathways_no_GO_iea_March_02_2023_symbol.gmt". In GSEA, I first loaded two files: the geneset database from Bader's lab and the ranks.rnk file, which was generated in the above step. 
 
 2. Then I ran GSEA using the parameters of 
-* Number of permutation: 1000
+* Number of permutations: 1000
 * Max size: 500
 * Min size: 15
 <br/>
@@ -36,10 +35,10 @@ Time took: 4days<br>
 
 
 
-* Visualize Gene set Enrichment Analysis in Cytoscape:   
-1. Download [Cytoscape(3.9.1)](https://cytoscape.org/), and load the GSEA file folder into the network following the pipeline`https://cytoscape.org/cytoscape-tutorials/protocols/enrichmentmap-pipeline/#/`.
+# Visualize Gene set Enrichment Analysis in Cytoscape:   
+1. Download [Cytoscape(3.9.1)](https://cytoscape.org/) and the EnrichmentMap app,  and load the GSEA file folder into the network following the pipeline`https://cytoscape.org/cytoscape-tutorials/protocols/enrichmentmap-pipeline/#/`.
 2. Adjust the threshold of the network, and record them. I used the threshold for node cutoff of Q-value of 0.01 and edge cutoff of 0.375. The blue nodes are the downregulated pathways, and the reds are the upregulated ones.
-3. Annotate the network using Annotate interface, and adjust the network to remove the overlapped regions.
+3. Annotate the network using the AutoAnnotate app, and adjust the network to remove the overlapped regions.
 4. Make a publication-ready figure by using the "publication-ready" in the "EnrichmentMap" control panel, and then make a legend using the "show legend" button.
 5. Collapse the network to find the themes.
 
@@ -83,7 +82,7 @@ Reactome: 623, with  Interferon alpha/beta signaling(17)
 WikiPathways: 359, with Type I interferon induction and signaling during SARS-CoV-2 infection(10).     
 All these could be found in the GSEA enrichment results. However, there are some up-regulated pathways the GSEA results that did not occur in the A2 thresholded method. These pathways of 19 protein synthesis are placed in the top-enriched rank of the up-regulated pathways from the GSEA results. 
 * I did not find any external publications which could explain why there are so many up-regulated protein syntheses. But the original paper discovered that many top-expressed genes are interferon proteins, which might indirectly lead to many different protein syntheses.
-* I chose the pathway of interferon signaling because it is important to the paper as it found expression of interferon-stimulated genes was increased in GDM amniocytes. I generated it as a gene network using STRING[@doncheva2018cytoscape], as shown below:
+* I chose the pathway of interferon signaling because it is important to the paper as it found expression of interferon-stimulated genes was increased in GDM amniocytes. I generated it as a gene network using the STRING app, as shown below:
 
 ![image](https://user-images.githubusercontent.com/91225124/229891322-800b9d58-b55f-4233-9cad-165ba6b812df.png)
 <br/>
@@ -94,7 +93,7 @@ All these could be found in the GSEA enrichment results. However, there are some
 
 # References:
 
-* For complete references, including the R packages, please refer to the a3.bib file. 
+* For complete references, including the R packages, please refer to the [a3.bib](https://github.com/bcb420-2023/Tianyan_Zhou/blob/main/a3.bib) file. 
 
 Doncheva, Nadezhda T, John H Morris, Jan Gorodkin, and Lars J Jensen. 2018. “Cytoscape StringApp: Network Analysis and Visualization of Proteomics Data.” Journal of Proteome Research 18 (2): 623–32.  
  
@@ -105,6 +104,8 @@ Kolberg, Liis, Uku Raudvere, Ivan Kuzmin, Jaak Vilo, and Hedi Peterson. 2020. �
 Kucera, Mike, Ruth Isserlin, Arkady Arkhangorodsky, and Gary D Bader. 2016. “AutoAnnotate: A Cytoscape App for Summarizing Networks with Semantic Annotations.” F1000Research 5 (1717): 1717.  
  
 Pinney, Sara E, Apoorva Joshi, Victoria Yin, So Won Min, Cetewayo Rashid, David E Condon, and Paul Zhipang Wang. 2020. “Exposure to Gestational Diabetes Enriches Immune-Related Pathways in the Transcriptome and Methylome of Human Amniocytes.” The Journal of Clinical Endocrinology & Metabolism 105 (10): 3250–64.   
+
+Shannon, Paul, Andrew Markiel, Owen Ozier, Nitin S Baliga, Jonathan T Wang, Daniel Ramage, Nada Amin, Benno Schwikowski, and Trey Ideker. 2003. “Cytoscape: A Software Environment for Integrated Models of Biomolecular Interaction Networks.” Genome Research 13 (11): 2498–2504.   
 
 Shannon, Paul, Andrew Markiel, Owen Ozier, Nitin S Baliga, Jonathan T Wang, Daniel Ramage, Nada Amin, Benno Schwikowski, and Trey Ideker. 2003. “Cytoscape: A Software Environment for Integrated Models of Biomolecular Interaction Networks.” Genome Research 13 (11): 2498–2504.   
 Subramanian, Aravind, Heidi Kuehn, Joshua Gould, Pablo Tamayo, and Jill P Mesirov. 2007. “GSEA-p: A Desktop Application for Gene Set Enrichment Analysis.” Bioinformatics 23 (23): 3251–53.   
