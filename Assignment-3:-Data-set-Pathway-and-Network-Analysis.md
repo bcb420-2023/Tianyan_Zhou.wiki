@@ -25,12 +25,18 @@ Time took: 4days<br>
 ![image](https://user-images.githubusercontent.com/91225124/229881132-4af95c81-11b9-493c-b397-2dcc8cd6edde.png)
 
 ## Results:
-* The down-regulated genesets are similar to assignment 2's result, focusing on the immune response. However, many up-regulated protein syntheses did not occur in the results of A2. This is a straightforward comparison because the top 20 up-regulated pathways are all made up of different kinds of protein, while the ones in A2 focus on other different ones. 
-* An overview of the up-regulated pathways:
+* The HTML [GSEA report](file:///C:/Users/Melody/gsea_home/output/apr02/GSEA.GseaPreranked.1680468184018/gsea_report_for_na_neg_1680468184018.html)
+* The down-regulated genesets are similar to assignment 2's result, focusing on the immune response. However, many up-regulated protein syntheses did not occur in the results of A2. This is a straightforward comparison because the top 20 up-regulated pathways are all made up of different kinds of protein, while the ones in A2 focus on other different ones.    
+* up-regulated pathways:
+ 
 ![image](https://user-images.githubusercontent.com/91225124/229881834-ee888a35-59a6-44b1-a168-e002b11a1446.png)
+
 ![image](https://user-images.githubusercontent.com/91225124/229881721-028b5cf7-3ba8-413f-b5d4-8dbaa6c1f147.png)
-* down-regulated pathways:
+
+* down-regulated pathways:   
+
 ![image](https://user-images.githubusercontent.com/91225124/229881887-a245e69a-280d-4578-be30-377a786989bf.png)
+
 ![image](https://user-images.githubusercontent.com/91225124/229881986-371cbfb9-a1f7-4945-a948-2a5214787122.png)
 
 
