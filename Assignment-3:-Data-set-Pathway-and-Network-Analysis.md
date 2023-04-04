@@ -13,41 +13,61 @@ Time took: 4days<br>
 2. Re-demonstrate the truck of codes in assignment 2, which performs differential gene expression analysis using the EdgeR method on a dataset obtained from GEO (Gene Expression Omnibus). The dataset is read from a text file containing normalized counts, and the samples are classified into groups based on their labels. The top differentially expressed genes are then identified using the EdgeR method, and the results are exported as a ranked list in a tab-separated text file.This ranked file is going to be used for the GSEA analysis for the next steps. 
 
 #  Non-thresholded Gene set Enrichment Analysis
-1. Download 
+1. Download the genesets from Bader's lab from `https://download.baderlab.org/EM_Genesets/current_release/Human/symbol/`. I selected the latest file with GOBP and all pathways "Human_GOBP_AllPathways_no_GO_iea_March_02_2023_symbol.gmt". In GSEA, I first loaded two files: the geneset database from Bader's lab and the ranks.rnk file, which was generated in the above step. 
 
-# Results:
+2. Then I ran GSEA using the parameters of 
+* Number of permutation: 1000
+* Max size: 500
+* Min size: 15
+<br/>
+![image](https://user-images.githubusercontent.com/91225124/229880873-dcbc6860-3bc4-4d58-b921-55a35fa4861e.png)
 
-* A simple limma model only considering the case/control group:
-![image](https://user-images.githubusercontent.com/91225124/225381506-1aa6099e-c4ce-490c-8452-c9ed9e320c74.png)
+3. Wait for a few minutes and open the results.
+![image](https://user-images.githubusercontent.com/91225124/229881132-4af95c81-11b9-493c-b397-2dcc8cd6edde.png)
 
-* A limma model created with the addition of the gender variable into the model:
-![image](https://user-images.githubusercontent.com/91225124/225381864-38715273-745d-43ed-a6ed-c9631bb3ec45.png)
+## Results:
+* The down-regulated genesets are similar to assignment 2's result, focusing on the immune response. However, many up-regulated protein syntheses did not occur in the results of A2. This is a straightforward comparison because the top 20 up-regulated pathways are all made up of different kinds of protein, while the ones in A2 focus on other different ones. 
+* An overview of the up-regulated pathways:
+![image](https://user-images.githubusercontent.com/91225124/229881834-ee888a35-59a6-44b1-a168-e002b11a1446.png)
+![image](https://user-images.githubusercontent.com/91225124/229881721-028b5cf7-3ba8-413f-b5d4-8dbaa6c1f147.png)
+* down-regulated pathways:
+![image](https://user-images.githubusercontent.com/91225124/229881887-a245e69a-280d-4578-be30-377a786989bf.png)
+![image](https://user-images.githubusercontent.com/91225124/229881986-371cbfb9-a1f7-4945-a948-2a5214787122.png)
 
-* A model with the QLF model:
-![image](https://user-images.githubusercontent.com/91225124/225382095-c1c38cb3-bdc6-4f00-a63b-29d3048d0a3e.png)
 
-* Volcano plot of the amount of differentially expressed genes, with the interested gene IFI4 shown in green.
-![image](https://user-images.githubusercontent.com/91225124/225468751-6cd4d071-f388-4422-96ad-8fc588b896b6.png)
 
-* Heatmaps: 2 heatmaps were created based on the limma model considering groups and genders, QLF model 
-![image](https://user-images.githubusercontent.com/91225124/225381714-77c27078-4662-42fd-bcc1-3bd9f7fb244f.png)
-![image](https://user-images.githubusercontent.com/91225124/225382386-c2cd1162-e2c0-42fb-b754-bba2beb6f957.png)
+* Visualize Gene set Enrichment Analysis in Cytoscape:   
+1. Download [Cytoscape(3.9.1)](https://cytoscape.org/), and load the GSEA file folder into the network following the pipeline`https://cytoscape.org/cytoscape-tutorials/protocols/enrichmentmap-pipeline/#/`.
+2. Adjust the threshold of the network, and record them. I used the threshold for node cutoff of Q-value of 0.01 and edge cutoff of 0.375. The blue nodes are the downregulated pathways, and the reds are the upregulated ones.
+3. Annotate the network using Annotate interface, and adjust the network to remove the overlapped regions.
+4. Make a publication-ready figure by using the "publication-ready" in the "EnrichmentMap" control panel, and then make a legend using the "show legend" button.
+5. Collapse the network to find the themes.
 
-* The top 30 Down-regulated genes:
-![image](https://user-images.githubusercontent.com/91225124/225380932-0566a65a-c1c2-4a76-aafd-80c77fc2673b.png)
-* The top 20 up-regulated genes:
-![image](https://user-images.githubusercontent.com/91225124/225381238-0445ae5f-d5e9-467c-aedd-dddc5f20a1e9.png)
+## Result:
 
-* G-Profiler:   
+![Figure 1. Overview of the original network](https://user-images.githubusercontent.com/91225124/229887047-6f74f048-9f2e-4ea9-bb68-13a3f1b8be9c.png)
+**Figure 1:** The basic overview of the geneset pathways generating by the default threshold.
+<br/>
+![Figure 2. The largest main network](https://user-images.githubusercontent.com/91225124/229887389-8670d306-b344-4566-ab67-088314dcf319.png)
+**Figure 2:** The most interconnected focus of the geneset pathways generating by the default threshold.
+<br/>
+![Figure 3. The annotated network](https://user-images.githubusercontent.com/91225124/229887848-27c643ae-7f88-4fb2-9828-4f253c303e36.png)
+**Figure 3:** The annotated gene pathways generated using the AutoAnnotate app.
+<br/>
+![Figure 4. A publication-ready network](https://user-images.githubusercontent.com/91225124/229888022-43215221-ab55-4ffb-8232-755d0172c245.png)
+**Figure 4:** The publication ready figure of the genesets.
+<br/>
+![Figure 5. The legends for figure 4](https://user-images.githubusercontent.com/91225124/229888192-48cc030a-c771-401c-8012-13965f5dd347.png)
+**Figure 5:** The legends for figure 4. 
+<br/>
+
+
+
+
+
+
+
  
-Results using both the upregulated and downregulated genes:   
-The top-hit for GO:BP term is negative regulation of the viral process, interferon alpha/beta signaling for Reactome, and type I interferon induction and signaling during SARS-CoV-2 infection.   
-      
-Results only using the upregulated genes:   
-Positive regulation of BMP signaling pathway FOR GO:BP, Loss of Function of FBXW7 in Cancer and NOTCH1 Signaling for Reactome, and Clock-controlled autophagy in bone metabolism for wikiPathways.   
-
-Results only using the downregulated genes:   
-Negative regulation of viral process for GO:BP, Interferon alpha/beta signaling for Reactome, and Type I interferon induction and signaling during SARS-CoV-2 infection.
 
 
 
